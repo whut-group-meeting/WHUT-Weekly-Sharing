@@ -4,6 +4,9 @@
 On every Monday, bring papers and lectures sharing and interpretation‌.
 |Date|Lecturer|Title|Paper/Lecture|Conference/Journal|Address|Slides|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Dec 24,2026|Leming Yu|CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents|Paper|AAAI 2027|[Paper PDF](https://arxiv.org/pdf/2608.01739)|[Slide Address](https://github.com/whut-group-meeting/WHUT-Weekly-Sharing/blob/main/Slides/Dec-24-2026/CoEvo-Mem.pptx)|
+|Dec 24,2026|Zhifeng Qin|Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models|Paper PDF|ACL 2025|[Paper PDF](https://arxiv.org/abs/2410.07176)|[Slide Address](https://github.com/whut-group-meeting/WHUT-Weekly-Sharing/blob/main/Slides/Dec-24-2026/ASTUTE%20RAG%20.pptx)|
+|Dec 24,2026|Ke Deng|G2-Reader: Dual Evolving Graphs for Multimodal Document QA|Paper|ICML 2026|[Paper PDF](https://openreview.net/pdf?id=1NACQKPp1n)|[Slide Address](https://github.com/whut-group-meeting/WHUT-Weekly-Sharing/blob/main/Slides/Dec-24-2026/G%C2%B2-Reader.pptx)|
 |Dec 17,2026|Yu Liu|Boosting Knowledge Utilization in Multimodal Large Language Models via Adaptive Logits Fusion and Attention Reallocation |Paper|NeurIPS 2025|[Paper PDF](https://openreview.net/forum?spm=5176.28103460.0.0.96a02988VCAbkl&id=qYkhCah8OZ)|[Slide Address](https://github.com/whut-group-meeting/WHUT-Weekly-Sharing/blob/main/Slides/Dec-17-2026/ALFAR.pptx)|
 |Dec 17,2026|Zhanwen Zhang|WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning|Paper|CVPR 2026|[Paper PDF](https://arxiv.org/abs/2512.02425)|[Slide Address](https://github.com/whut-group-meeting/WHUT-Weekly-Sharing/blob/main/Slides/Dec-17-2026/WorldMM.pptx)|
 |Dec 17,2026|Qinghua Huang|EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval|Paper|---|[Paper PDF](https://arxiv.org/abs/2610.11553)|[Slide Address](https://github.com/whut-group-meeting/WHUT-Weekly-Sharing/blob/main/Slides/Dec-17-2026/EVIE.pptx)|
